@@ -1,41 +1,26 @@
-# Airline_Booking_Analysis_Dashboard
+# Airline Booking Analysis Dashboard (Excel)
 
-This project provides an interactive Excel dashboard designed to analyze booking data and generate actionable insights for decision-makers.
+An interactive Excel dashboard on airline booking data, focused on when people book, how they book and what they buy with the ticket.
 
-🔍 Dashboard Highlights
+![Dashboard preview](preview.png)
 
-Booking Rate by Channel → See how Internet and Mobile channels perform.
+## What the dashboard shows
 
-Trip Type Distribution → Compare Circle Trips, One-Way, and Round Trips.
+- Booking rate by channel, Internet against Mobile
+- Trip type distribution: circle trips, one way, round trip
+- Booking volume by day and by hour, to find the peak booking windows
+- Service preferences: meals, extra baggage and in-flight services
+- The 20 longest flight durations by route
+- The top 10 booking origins by country
 
-Booking Volume by Day & Hour → Identify peak booking times for campaigns.
+## How to use it
 
-Service Preferences → Track demand for meals, extra baggage, and in-flight services.
+Download `Airline Booking Data Analysis Dashboard.xlsx`, open it in desktop Excel, and use the slicers and filters to explore the data.
 
-Top 20 Flight Durations by Route → Discover which routes have the longest flights.
+## Tools
 
-Top 10 Booking Origins → Visualize bookings by country.
+Excel, PivotTables, PivotCharts, slicers, data cleaning.
 
-🛠 Tools & Techniques
+## What I did
 
-Excel – Main tool for building the dashboard
-
-Pivot Tables & Pivot Charts – For summarizing and visualizing data
-
-Slicers – For easy filtering
-
-Data Cleaning – To ensure accuracy and reliability
-
-🎯 Goal
-
-To help teams and stakeholders understand booking trends, optimize marketing strategies, and make faster, data-driven decisions.
-
-📂 How to Use
-
-Download the Excel file from this repository
-
-Open it in Excel (desktop recommended)
-
-Use slicers and filters to explore the data interactively
-
-🔗 Project Link: https://github.com/zeyadhvrb/Airline_Booking_Analysis_Dashboard/blob/066c07f002bf85fcea47dea53a2a4324d3fb2015/Airline%20Booking%20Data%20Analysis%20Dashboard.xlsx
+Cleaned the booking data, built the pivot tables behind each view, designed the layout and set up the filters so a marketing or revenue team can answer questions from the page without touching the data.
